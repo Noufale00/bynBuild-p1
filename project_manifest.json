@@ -1,0 +1,12 @@
+{
+  "project": "Legends of Eldoria - RPG",
+  "engine": "Godot 4.3+",
+  "kind": "3D action RPG source MVP",
+  "entry_scene": "scenes/main.tscn",
+  "scripts": [
+    "scripts/game.gd",
+    "scripts/player.gd",
+    "scripts/enemy.gd",
+    "scripts/pickup.gd"
+  ]
+}
